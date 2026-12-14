@@ -13,13 +13,14 @@
     padding: 28px;
     border-radius: 18px;
     box-shadow: 0 8px 25px rgba(0,0,0,0.08);
-    text-align: center;
+    text-align: center !important;
     border: 1px solid #e6e9ef;
   }
 
   .gazz-main img {
     width: 210px;
-    margin-bottom: 18px;
+    margin: 0 auto 18px auto;
+    display: block;
     filter: drop-shadow(0 2px 4px rgba(0,0,0,0.15));
   }
 
@@ -38,7 +39,11 @@
     border-radius: 14px;
     background: linear-gradient(135deg, #f9fbff, #eef3ff);
     transition: 0.3s;
-    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center !important;
   }
 
   .division-box:hover {
@@ -54,8 +59,9 @@
   }
 
   .gazz-btn {
-    display: block;
-    margin: 0 auto;
+    display: inline-block !important;
+    margin: 0 auto !important;
+    float: none !important;
     background: #0d5ef4;
     color: #fff;
     border: none;
@@ -94,11 +100,11 @@
 <div class="gazz-main">
   <img src="https://developerdragonpanda.github.io/JKBOSE-Results/JKBOSE%20Logo.png" alt="JKBOSE">
 
-<h3 style="color: red;"><b>CLASS 10TH</b></h3>
+  <h3 style="color: red;"><b>CLASS 10TH</b></h3>
 
   <div class="gazz-title">ɢᴀᴢᴇᴛᴛᴇ ʀᴇꜱᴜʟᴛ</div>
 
-<p> Annual Regular WZ Oct-Nov 2026 </p>
+  <p> Annual Regular Oct-Nov 2026 </p>
 
   <div class="division-box">
     <div class="division-title"> Jammu Division</div>
